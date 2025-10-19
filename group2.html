@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shader Group 1</title>
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="grid-container container">
+    <div class="canvas-block">
+      <canvas id="canvas7"></canvas>
+      <span>7</span>
+    </div>
+    <div class="canvas-block">
+      <canvas id="canvas8"></canvas>
+      <span>8</span>
+    </div>
+    <div class="canvas-block">
+      <canvas id="canvas9"></canvas>
+      <span>9</span>
+    </div>
+    <div class="canvas-block">
+      <canvas id="canvas10"></canvas>
+      <span>10</span>
+    </div>
+    <div class="canvas-block">
+      <canvas id="canvas11"></canvas>
+      <span>11</span>
+    </div>
+    <div class="canvas-block">
+      <canvas id="canvas12"></canvas>
+      <span>12</span>
+    </div>
+    <div class="canvas-block">
+      <canvas id="canvas13"></canvas>
+      <span>13</span>
+    </div>
+    <div class="canvas-block">
+      <canvas id="canvas14"></canvas>
+      <span>14</span>
+    </div>
+
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+  <script type="module">
+    import { initCanvas } from './js/main.js';
+    initCanvas("canvas7", "shaders/shader7.frag");
+    initCanvas("canvas8", "shaders/shader8.frag");
+    initCanvas("canvas9", "shaders/shader9.frag");
+    initCanvas("canvas10", "shaders/shader10.frag");
+    initCanvas("canvas11", "shaders/shader11.frag");
+    initCanvas("canvas12", "shaders/shader12.frag");
+    initCanvas("canvas13", "shaders/shader13.frag");
+    initCanvas("canvas14", "shaders/shader14.frag");
+   
+  </script>
+</body>
+</html>

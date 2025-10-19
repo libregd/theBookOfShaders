@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>关于这个项目 | About This Project</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 2em;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .tabs {
+      display: flex;
+      border-bottom: 2px solid #ccc;
+      margin-bottom: 1em;
+    }
+
+    .tab {
+      padding: 10px 20px;
+      cursor: pointer;
+      border: none;
+      background: none;
+      font-size: 16px;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .tab.active {
+    
+      font-weight: bold;
+      color: #e0be98;
+    }
+
+    .content-cn, .content-en {
+      display: none;
+    }
+
+    .active-content {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="tabs">
+    <button class="tab active" onclick="switchLang('cn', this)">中文</button>
+    <button class="tab" onclick="switchLang('en', this)">English</button>
+  </div>
+
+  <div class="content-cn active-content">
+    <h2>关于这个项目</h2>
+    <p>这是一本书《 <a href="https://thebookofshaders.com/" target="_blank">The Book of Shaders</a>》的个人练习项目。</p>
+    <p>所有的 shader 都是 fragment shader（.frag 文件），你可以在 <code>./shaders/</code> 文件夹中找到它们。</p>
+    <p>由于浏览器对 canvas 数量有限制，所有 shader 被分成多个页面，每页最多展示 16 个。</p>
+    <p>主页面 <code>index.html</code> 通过侧边栏切换不同的 <code>group.html</code> 页面。</p>
+    <p>项目结构非常简单，适合学习和分享。</p>
+    <p>完整代码请见 <a href="https://github.com/your-repo" target="_blank">GitHub 仓库</a>。</p>
+  </div>
+
+  <div class="content-en">
+    <h2>About This Project</h2>
+    <p>This is a personal exercise based on the book <em> <a href="https://thebookofshaders.com/" target="_blank">The Book of Shaders</a></em>.</p>
+    <p>All shaders are fragment shaders (.frag files), located in the <code>./shaders/</code> folder.</p>
+    <p>Due to browser canvas limits, shaders are split across multiple pages, each showing up to 16 canvases.</p>
+    <p>The main page <code>index.html</code> uses a sidebar to switch between different <code>group.html</code> files.</p>
+    <p>The structure is simple and great for learning and sharing.</p>
+    <p>Full source code is available on <a href="https://github.com/your-repo" target="_blank">GitHub</a>.</p>
+  </div>
+
+  <script>
+    function switchLang(lang, tabButton) {
+      // 切换内容显示
+      document.querySelector('.content-cn').classList.remove('active-content');
+      document.querySelector('.content-en').classList.remove('active-content');
+      document.querySelector('.content-' + lang).classList.add('active-content');
+
+      // 切换 tab 样式
+      document.querySelectorAll('.tab').forEach(btn => btn.classList.remove('active'));
+      tabButton.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>

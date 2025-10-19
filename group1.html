@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shader Group 1</title>
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="grid-container container">
+    <div class="canvas-block">
+      <canvas id="canvas1"></canvas>
+      <span>1</span>
+    </div>
+    <div class="canvas-block">
+      <canvas id="canvas2"></canvas>
+      <span>2</span>
+    </div>
+    <div class="canvas-block">
+      <canvas id="canvas3"></canvas>
+      <span>3</span>
+    </div>
+    <div class="canvas-block">
+      <canvas id="canvas4"></canvas>
+      <span>4</span>
+    </div>
+    <div class="canvas-block">
+      <canvas id="canvas5"></canvas>
+      <span>5</span>
+    </div>
+    <div class="canvas-block">
+      <canvas id="canvas6"></canvas>
+      <span>6</span>
+    </div>
+    
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+  <script type="module">
+    import { initCanvas } from './js/main.js';
+     initCanvas("canvas1", "shaders/shader1.frag");
+    initCanvas("canvas2", "shaders/shader2.frag");
+    initCanvas("canvas3", "shaders/shader3.frag");
+    initCanvas("canvas4", "shaders/shader4.frag");
+    initCanvas("canvas5", "shaders/shader5.frag");
+    initCanvas("canvas6", "shaders/shader6.frag");
+    
+  </script>
+</body>
+</html>
